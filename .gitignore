@@ -1,0 +1,56 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Data files (generated, not source code)
+data/*.csv
+data/*.parquet
+data/*.json
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model artifacts (can be large)
+*.pt
+*.pth
+*.pkl
+*.bin
+*.ckpt
+
+# LightGBM model files
+*.lgb
+*.txt.model
+
+# FAISS index files
+*.index
+*.faiss
+
+# Logs
+*.log
+logs/
+
+# MLflow
+mlruns/
+
+# Airflow
+airflow.db
+airflow.cfg
+
+# Env vars
+.env
+.env.*
